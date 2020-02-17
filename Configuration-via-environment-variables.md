@@ -1,6 +1,4 @@
-## Configuration via environmental variabels
-
-The following table documents all available environment variables.
+The following table documents all available environment variables that can be set via the dockerfile (needs rebuilding of image) or at runtime.
 
 | Variable                   | Description                                                                                                                                                                                                                                                                                                    | Examples                                                                                                                                                                         |
 |----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
