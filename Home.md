@@ -1,7 +1,3 @@
-# Welco me to the sound-heat-map wiki!
-
-This is the documentation for the sound-heat-map module.
-
 ## Configuration via environmental variabels
 
 The following table documents all available environment variables.
