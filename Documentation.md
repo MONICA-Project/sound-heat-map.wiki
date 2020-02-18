@@ -101,6 +101,9 @@ The data published via MQTT has the following form
 }
 ```
 
+The grid of positions has the following shape, where it is assumed that the vertical lines are oriented toward North while the horizontal lines toward East.
+
+![](https://raw.githubusercontent.com/MONICA-Project/sound-heat-map/master/docs/position_grid.png)
 
 
  
