@@ -17,7 +17,13 @@ This registers a separate sound-heat-map for each weighting function. The MQTT b
 
 #### 2. Querying the OGC SensorThing server for available sound-level-meter datastreams
 
-The OGC SensorThing instance at `GOST_URL` is queried for ObservedProperties with name `CPBLZeq` using a GET request to `GOST_URL/ObservedProperties?$filter=FILTER_MICS`
+1. The OGC SensorThing instance at `GOST_URL` is queried for the `@iot.id` of the ObservedProperty with name `CPBLZeq` using a GET request to `GOST_URL/ObservedProperties?$filter=equals(name, 'CPBLZeq')`. These are the sound level meter measurements in third octave bands with Z-weighting.
+2. Using this `@iot.id`, all Datastreams that report this property and their ids are found with a GET request to `GOST_URL/ObservedProperties(@iot.id)/Datastreams?$filter=FILTER_MICS`.
+
+#### 3. Subscribing to the relevant MQTT topics
+
+
+ 
 
 
 
