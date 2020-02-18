@@ -41,7 +41,7 @@ The data published via MQTT has the following form
   'result': {
     'bandFrequencies': ['fullband'],         # array of F frequencies at which the sound heat map was computed or single array with value 'fullband' if weighting is of form Xfullband
     'cellsize': 0.0005,                      # same as CELLSIZE
-    'data': [                                # the sound heat map array with shape (F, M, N), where F is the number of frequencies, M, the number of points in lat direction and N the number of points in lon direction
+    'data': [                                # the sound heat map array with shape (nfreqs, nrows, ncols), if an entry is `None`, then this point would lie outside of POLYGON_AREA and has not been computed.
       [
         [None, None, 61.16170974554575, 61.22001969608816, 62.70934715607899, 66.01747203806102, 62.70656440700863, 66.97022932772084, 66.66681481958487, 67.73455449691062, None, None, None],
         [None, None, 60.57488716873579, 62.43261204100733, 61.44134741111532, 64.38821238338664, 66.59251917412487, 64.17663748240035, 64.6526455193025, 66.10278134127712, 63.7350140509989, None, None],
@@ -63,8 +63,8 @@ The data published via MQTT has the following form
         [None, 61.463444287788896, 58.53685247818876, 61.98314279023441, 60.698414785449295, 60.23017478355818, 62.83523394708821, 63.17478033107683, 61.81339559424812, 62.214675883925096, 63.77339407936358, 61.67857753733094, None],
       ],
     ],
-    'endtime': '2020-02-18T16:38:30',
-    'input_positions': {
+    'endtime': '2020-02-18T16:38:30',        # starttime and endtime specify time span over which data was averaged  
+    'input_positions': {                     # These are the same as POLYGON_AREA, SOURCES, WALLS with additional positions of the sound level meters (slm_latlon)
       'shm_area': [
         [45.056, 45.06, 45.061, 45.055],
         [7.676, 7.676, 7.685, 7.685],
@@ -88,16 +88,16 @@ The data published via MQTT has the following form
         ],
       ],
     },
-    'lat_0': 45.055,
-    'lon_0': 7.676,
+    'lat_0': 45.055,                          # lowest left point of data grid
+    'lon_0': 7.676,                           # lowest left point of data grid
     'ncols': 13,
     'nfreq': 1,
     'nrow': 18,
     'starttime': '2020-02-18T16:38:10',
-    'timeStamp': '2020-02-18T16:38:30',
-    'unit': 'SPL dB Cfullband',
+    'timeStamp': '2020-02-18T16:38:30',      # same as endtime
+    'unit': 'SPL dB Cfullband',              # the unit of the sound heat map data
   },
-  'resultTime': '2020-02-18T16:38:41.561359Z',
+  'resultTime': '2020-02-18T16:38:41.561359Z',  # Time when this sound heat map was computed
 }
 ```
 
