@@ -24,7 +24,7 @@ This step is repeated every `UPDATE_DATASTREAMS_PERIODE` seconds to update the l
 
 #### 3. Subscribing to the relevant MQTT topics
 
-For each sound-level-meter datastream found in the last step, the module
+The module connects to the MQTT broker via the address received in step 1. For each sound-level-meter datastream found in step 2 the module
 
 1. checks if the positions of the sensor is inside the sound heat map area specified by `POLYGON_AREA`, if so
 2. subscribes to the corresponding MQTT topic `MQTT_BROKER_PREFIX/Datastream({@iot.id})/Observations`
