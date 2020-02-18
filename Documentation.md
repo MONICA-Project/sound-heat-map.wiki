@@ -37,11 +37,11 @@ The data published via MQTT has the following form
 
 ```json
 {
-  'phenomenonTime': '2020-02-18T16:38:30Z',  # same as endtime
-  'result': {
-    'bandFrequencies': ['fullband'],         # array of F frequencies at which the sound heat map was computed or single array with value 'fullband' if weighting is of form Xfullband
-    'cellsize': 0.0005,                      # same as CELLSIZE
-    'data': [                                # the sound heat map array with shape (nfreqs, nrows, ncols), if an entry is `null`, then this point would lie outside of POLYGON_AREA and has not been computed.
+  "phenomenonTime": "2020-02-18T16:38:30Z",  // same as endtime
+  "result": {
+    "bandFrequencies": ["fullband"],         // array of F frequencies at which the sound heat map was computed or single array with value "fullband" if weighting is of form Xfullband
+    "cellsize": 0.0005,                      // same as CELLSIZE
+    "data": [                                // the sound heat map array with shape (nfreqs, nrows, ncols), if an entry is `null`, then this point would lie outside of POLYGON_AREA and has not been computed.
       [
         [null, null, 61.16170974554575, 61.22001969608816, 62.70934715607899, 66.01747203806102, 62.70656440700863, 66.97022932772084, 66.66681481958487, 67.73455449691062, null, null, null],
         [null, null, 60.57488716873579, 62.43261204100733, 61.44134741111532, 64.38821238338664, 66.59251917412487, 64.17663748240035, 64.6526455193025, 66.10278134127712, 63.7350140509989, null, null],
@@ -63,21 +63,21 @@ The data published via MQTT has the following form
         [null, 61.463444287788896, 58.53685247818876, 61.98314279023441, 60.698414785449295, 60.23017478355818, 62.83523394708821, 63.17478033107683, 61.81339559424812, 62.214675883925096, 63.77339407936358, 61.67857753733094, null],
       ],
     ],
-    'endtime': '2020-02-18T16:38:30',        # starttime and endtime specify time span over which data was averaged  
-    'input_positions': {                     # These are the same as POLYGON_AREA, SOURCES, WALLS with additional positions of the sound level meters (slm_latlon)
-      'shm_area': [                          # The polgyon that defines the sound heat map area, same as POLYGON_AREA
+    "endtime": "2020-02-18T16:38:30",        // starttime and endtime specify time span over which data was averaged  
+    "input_positions": {                     // These are the same as POLYGON_AREA, SOURCES, WALLS with additional positions of the sound level meters (slm_latlon)
+      "shm_area": [                          // The polgyon that defines the sound heat map area, same as POLYGON_AREA
         [45.056, 45.06, 45.061, 45.055],
         [7.676, 7.676, 7.685, 7.685],
       ],
-      'slm_latlon': [                        # Positions of sound level meters that were used for computation of this map
+      "slm_latlon": [                        // Positions of sound level meters that were used for computation of this map
         [45.05829, 45.057837, 45.059172, 45.058518],
         [7.67847, 7.681555, 7.678986, 7.678854],
       ],
-      'sources_latlon': [                    # The source positions in the sound propagation model, same as SOURCES
+      "sources_latlon": [                    // The source positions in the sound propagation model, same as SOURCES
         [45.0619, 45.0619, 45.0619],
         [7.6801, 7.68, 7.68005],
       ],
-      'walls_latlon': [                      # The positions of reflecting walls in the sound propagation modle, same as WALLS
+      "walls_latlon": [                      // The positions of reflecting walls in the sound propagation modle, same as WALLS
         [
           [45.055],
           [45.0619],
@@ -88,17 +88,18 @@ The data published via MQTT has the following form
         ],
       ],
     },
-    'lat_0': 45.055,                          # positions in lat/lon of lowest left point of data grid 
-    'lon_0': 7.676,                           # can be used together with cellsize, nrow and ncols to compute positions grid of the data
-    'ncols': 13,
-    'nfreq': 1,
-    'nrow': 18,
-    'starttime': '2020-02-18T16:38:10',
-    'timeStamp': '2020-02-18T16:38:30',      # same as endtime
-    'unit': 'SPL dB Cfullband',              # the unit of the sound heat map data
+    "lat_0": 45.055,                          // positions in lat/lon of lowest left point of data grid 
+    "lon_0": 7.676,                           // can be used together with cellsize, nrow and ncols to compute positions grid of the data
+    "ncols": 13,
+    "nfreq": 1,
+    "nrow": 18,
+    "starttime": "2020-02-18T16:38:10",
+    "timeStamp": "2020-02-18T16:38:30",      // same as endtime
+    "unit": "SPL dB Cfullband",              // the unit of the sound heat map data
   },
-  'resultTime': '2020-02-18T16:38:41.561359Z',  # Time when this sound heat map was computed
-}```
+  "resultTime": "2020-02-18T16:38:41.561359Z",  // Time when this sound heat map was computed
+}
+```
 
 
 
