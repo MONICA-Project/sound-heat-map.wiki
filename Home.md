@@ -1,5 +1,7 @@
 Welcome to the sound-heat-map wiki!
 
+Read about the sound propagation algorithm [here](https://github.com/MONICA-Project/sound-heat-map/wiki/Propagation-algorithm).
+
 The sound heat map module is initializing itself in the following steps (all-caps variables are configuration parameters set as [environment variables](https://github.com/MONICA-Project/sound-heat-map/wiki/Configuration-via-environment-variables)):
 
 #### 1. Registration as a service with LinkSmart node
